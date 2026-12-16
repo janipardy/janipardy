@@ -5,6 +5,6 @@
 
 select{font:inherit;width:100%;border:1px solid #e1e1e8;border-radius:6px;padding:12px;background:#fafafa;color:#252743}select:focus-visible{outline:3px solid #ec8c55;outline-offset:3px}.category-type{max-width:300px;margin-top:20px}.video-clue-row{grid-template-columns:70px 1fr 1fr 1fr auto}#clue-video{display:block;width:100%;max-height:55vh;margin:24px auto;background:#101334;border-radius:8px}#video-missing{color:#77798c}@media(max-width:700px){.video-clue-row{grid-template-columns:1fr 1fr}.video-clue-row .field:first-of-type{grid-column:1/-1}}
 
-.youtube-player{position:relative;width:100%;aspect-ratio:16/9;margin:24px auto;overflow:hidden;border-radius:8px;background:#101334}#youtube-video{display:block;width:100%;height:100%;border:0}.youtube-title-cover{position:absolute;inset:0 0 auto;height:70px;background:#101334;z-index:1}
+.youtube-player{position:relative;width:100%;aspect-ratio:16/9;margin:24px auto;overflow:hidden;border-radius:8px;background:#101334}#youtube-video{display:block;width:100%;height:100%;border:0}
 
 .saved-list{display:grid;gap:12px}.saved-card{display:flex;align-items:center;gap:12px;background:white;border:1px solid #e8e6e1;border-radius:10px;padding:22px}.saved-card>div{flex:1}.saved-card p{color:#77798c;margin:7px 0 0;font-size:13px}@media(max-width:700px){.tabs{gap:16px;flex-wrap:wrap}.saved-card{align-items:flex-start;flex-wrap:wrap}.saved-card>div{flex-basis:100%}}
