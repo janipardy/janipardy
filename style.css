@@ -7,4 +7,6 @@ select{font:inherit;width:100%;border:1px solid #e1e1e8;border-radius:6px;paddin
 
 .youtube-player{position:relative;width:100%;aspect-ratio:16/9;margin:24px auto;overflow:hidden;border-radius:8px;background:#101334}#youtube-video{display:block;width:100%;height:100%;border:0}
 
+dialog:has(#video-stage:not([hidden])){width:calc(100% - 32px);max-width:none;max-height:calc(100% - 32px)}dialog:has(#video-stage:not([hidden])) .dialog-inner{padding:24px 24px 30px}.youtube-player{width:min(100%, 128vh);margin:16px auto}#clue-video{width:min(100%, 128vh);max-height:72vh;margin:16px auto}
+
 .saved-list{display:grid;gap:12px}.saved-card{display:flex;align-items:center;gap:12px;background:white;border:1px solid #e8e6e1;border-radius:10px;padding:22px}.saved-card>div{flex:1}.saved-card p{color:#77798c;margin:7px 0 0;font-size:13px}@media(max-width:700px){.tabs{gap:16px;flex-wrap:wrap}.saved-card{align-items:flex-start;flex-wrap:wrap}.saved-card>div{flex-basis:100%}}
