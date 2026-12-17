@@ -4,6 +4,8 @@ A game-night quiz builder and host-controlled Jeopardy-style game. Edit the samp
 
 Open `index.html` in a browser or serve this directory as a static site. No build step or backend is required.
 
+Each question can have an optional image: enter an image URL or choose an image file in the editor. Uploaded images are included in exported quizzes and use browser storage, so large images may need to be resized. Image URLs must be accessible to the browser.
+
 For a video round, select **Video vóór de vraag** as the category type and enter a direct video file URL or a YouTube watch URL for each question. YouTube URLs can include `start` and `end` parameters in seconds. During play, use the video controls and select **Toon vraag** when ready. Video URLs must be accessible to the browser, and YouTube videos must allow embedding.
 
 ## GitHub Pages
