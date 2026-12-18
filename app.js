@@ -10,7 +10,182 @@
       {name:'Wetenschap', clues:[['De planeet die bekendstaat als de rode planeet.','Mars'],['Bij deze temperatuur in Celsius bevriest water.','Nul graden'],['Het scheikundige symbool voor goud.','Au'],['De energiecentrale van de cel.','Mitochondriën'],['Het meest voorkomende gas in de aardatmosfeer.','Stikstof']]}
     ].map(c=>({...c,clues:c.clues.map((a,i)=>({value:(i+1)*200,clue:a[0],answer:a[1]}))}))
   };
-  const festivalQuiz = {title:'Niels gaat naar festivals',categories:[{name:'Niels gaat naar festivals',type:'video',clues:[{value:100,clue:'',answer:'',video:'https://youtu.be/naJnkck3Nbw'},{value:200,clue:'',answer:'',video:'https://youtu.be/3gjmYByPeTQ'},{value:300,clue:'',answer:'',video:'https://youtu.be/xLiVdlWmkfk'},{value:400,clue:'',answer:'',video:'https://youtu.be/2PC82UdK_lA'},{value:500,clue:'',answer:'',video:'https://youtu.be/AYMFUV4WEDk'}]},{name:'Bekende apen',clues:[100,200].map(value=>({value,clue:'',answer:''}))}]};
+  const festivalQuiz = {
+    "title": "Niels gaat naar festivals",
+    "categories": [
+      {
+        "name": "Niels gaat naar festivals",
+        "clues": [
+          {
+            "value": 100,
+            "clue": "Britse band die bij het grote publiek doorbrak met 'Papillon' en in 2010 Rock Werchter geschiedenis schreef met No Sound But The Wind",
+            "answer": "Editors",
+            "video": "https://youtu.be/naJnkck3Nbw"
+          },
+          {
+            "value": 200,
+            "clue": "Belgische rockgroep aangevoerd door de Dewaele broers en Stefaan Van Leuven. Staan bekend om hun remixes van nummers van onder andere David Bowie, Rolling Stones, Robbie Williams en Muse. Hadden ook een eigen radio station in Grand Theft Auto V.",
+            "answer": "Soulwax",
+            "video": "https://youtu.be/3gjmYByPeTQ"
+          },
+          {
+            "value": 300,
+            "clue": "Virtuele band opgericht in 1998 met 2-D, Noodle, Russel en Murdoc als leden. Wordt in de echte wereld geleid door Blur-frontman Damon Albarn",
+            "answer": "Gorillaz",
+            "video": "https://youtu.be/xLiVdlWmkfk"
+          },
+          {
+            "value": 400,
+            "clue": "Psychedelische indie rock band onder leiding van Joachim Liebens. Won in 2021 Studio Brussel's \"De Nieuwe Lichting\" wedstrijd. Brachten afgelopen mei hun tweede album \"Boys Cry Too\" uit wiens titel verwijst naar \"Boys Don't Cry\" van The Cure.",
+            "answer": "The Haunted Youth",
+            "video": "https://youtu.be/2PC82UdK_lA"
+          },
+          {
+            "value": 500,
+            "clue": "Amerikaanse rockband wiens vierde album \"Never Enough\" eerder dit jaar werd bekroond met een Grammy.",
+            "answer": "Turnstile",
+            "video": "https://youtu.be/AYMFUV4WEDk"
+          }
+        ],
+        "type": "video"
+      },
+      {
+        "name": "Bekende Apen",
+        "clues": [
+          {
+            "value": 100,
+            "clue": "Chimpansee met matrozenpakje. Werd door een koning in ballingschap in Thailand geschonken aan Jommeke en zijn vrienden.",
+            "answer": "Choco"
+          },
+          {
+            "value": 200,
+            "clue": "Makaak-aapje dat verstoten was door zijn soortgenoten en zijn troost dan maar zocht in een knuffel.",
+            "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQzLyiJYWT3RT7s8yk_L3eq8ADdbKh2hp3FkYOdHMc6tLTtPUNb7rOcPBjDEYJgvglVc-PPvMmQzZ-R_NJOyABJfwUdefGqIVZSkKwJFGs",
+            "answer": "Punch"
+          },
+          {
+            "value": 300,
+            "clue": "43-jarige chimpanzee die volgens zijn huidige verzorgers zeer cameraschuw is. Dit is vreemd, aangezien hij vaak samen in beeld kwam met zijn vorige eigenaar, Michael Jackson.",
+            "answer": "Bubbles"
+          },
+          {
+            "value": 400,
+            "clue": "Aartsvijand van The Powerpuff Girls. Heeft zelfs ook een boel aapachtige handlangers zoals Baboon Kaboom, Bonzo Bango en Pappy Wappy.",
+            "image": "https://static.wikia.nocookie.net/powerpuff/images/3/34/Mojo_Jojo.png/revision/latest?cb=20250920111216",
+            "answer": "Mojo Jojo"
+          },
+          {
+            "value": 500,
+            "clue": "Acteur die de Chimpanzee Caesar vorm gaf in de \"Planet of the Apes\"-trilogie die liep van 2011 tot 2017. Werd wereldberoemd als Gollum uit de Lord of the Rings films",
+            "answer": "Andy Serkis"
+          }
+        ]
+      },
+      {
+        "name": "Jimmy's",
+        "clues": [
+          {
+            "value": 100,
+            "clue": "Diersoort waartoe \"Jimothy\" behoort, die viraal ging nadat een filmpje van hem opdook terwijl hij rondliep in Seattle.",
+            "image": "https://keiththecat.org/wp-content/uploads/2026/07/Jimothy.png",
+            "answer": "Wasbeer"
+          },
+          {
+            "value": 200,
+            "clue": "Typetje van komiek Chris Van de Durpel. Scoorde in de jaren '90 ook in de Vlaamse hitlijsten met nummers als \"Ik ben een vent!\" en \"Zo macho!\"",
+            "image": "https://i.discogs.com/1HWaK5NIRpjKEYB6nFIs2o34AnZLce3k7BfuJQ3tNE4/rs:fit/g:sm/q:90/h:449/w:491/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9BLTI3NjAz/My0xMTg4MTU4MDIz/LmpwZWc.jpeg",
+            "answer": "Jimmy B"
+          },
+          {
+            "value": 300,
+            "clue": "Talkshowhost wiens programma door de Trump-regering tijdelijk werd stilgelegd omwille van een monoloog over Charlie Kirk",
+            "image": "https://media.cnn.com/api/v1/images/stellar/prod/gettyimages-2309538355.jpg",
+            "answer": "Jimmy Kimmel"
+          },
+          {
+            "value": 400,
+            "clue": "Naam die Jimmy Donaldson aan zijn social media kanalen gaf. Zijn video's staan bekend om extreme challenges waarbij deelnemers grote hoeveelheden geld kunnen winnen.",
+            "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b1/MrBeast_in_2026.png/330px-MrBeast_in_2026.png",
+            "answer": "Mr Beast"
+          },
+          {
+            "value": 500,
+            "clue": "Gitarist bij Led Zeppelin en The Yardbirds. Legde de basis voor Hard Rock en Metal riffs.",
+            "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQzg-kpYEtN0-Hrj1j0429zlSNyvx6aFjQFs_cGuRFMHpJLwdqVb8q9-DgV-M6ShdAPeBxwrvydEIwF5TcL-Ud-nDRXxglSW9H4pdIl8A",
+            "answer": "Jimmy Page"
+          }
+        ]
+      },
+      {
+        "name": "Star Wars?",
+        "clues": [
+          {
+            "value": 100,
+            "clue": "Mandaloriaanse strijder, graffiti artiest en Jedi-leerling die deel uitmaakte van de bemanning het de \"Ghost\"...Of was het de bekendste weervrouw van VRT?",
+            "image": "https://lumiere-a.akamaihd.net/v1/images/sabine-wren-main_be6cc30d.jpeg",
+            "answer": "Sabine Wren/Sabine Hagedoren"
+          },
+          {
+            "value": 200,
+            "clue": "Smokkelaar en vriend van Han Solo...of misschien een Brits-Belgische Formule 1 piloot die in 2025 wereldkampioen werd voor McLaren?",
+            "image": "https://bi.org/wp-content/uploads/2020/11/featured-bi-character-lando-calrissian.jpg",
+            "answer": "Lando Calrissian/Lando Norris"
+          },
+          {
+            "value": 300,
+            "clue": "Eén van de bekendste piloten langs de kant van de Rebellen. Overleefde aanvallen op beide Death Stars. Of hadden we het over een grote eilandengroep in de Caraïbische Zee waarin onder andere Cuba, Jamaica, Puerto Rico en de ABC-eilanden gelegen zijn?",
+            "image": "https://static.wikia.nocookie.net/starwars/images/6/62/WedgeMissionAccomplished.jpg",
+            "answer": "Wedge Antilles/Antillen"
+          },
+          {
+            "value": 400,
+            "clue": "Achternaam van een premiejager en diens kloon. Die laatste werd door Luke Skywalker in de Sarlacc-put gegooid. Of gaat het over de voormalige naam van de Billie Jean King Cup, één van de belangrijkste toernooien voor vrouwelijke tennissters?",
+            "image": "https://upload.wikimedia.org/wikipedia/en/3/3e/FettbobaJB.png",
+            "answer": "Boba en Jango Fett/Fed(eration) Cup"
+          },
+          {
+            "value": 500,
+            "clue": "Officier aan boord van de Death Star die de vloot aanvoerde. Of ging het over een krijger gespeeld door Arnold Schwarzenegger in een gelijknamige film uit 1982?",
+            "image": "https://static.wikia.nocookie.net/starwars/images/b/b6/Admiral_Motti.png",
+            "answer": "Conan Motti/Conan the Barbarian"
+          }
+        ]
+      },
+      {
+        "name": "De Slimste Mens podiumplekken",
+        "clues": [
+          {
+            "value": 100,
+            "clue": "Wetenschapscommunicator en \"Neveneffect\" die het in 2008 niet tot in de top drie schopte, maar in 2019 de oorkonde wel in ontvangst mocht nemen.",
+            "answer": "Lieven Scheire"
+          },
+          {
+            "value": 200,
+            "clue": "Allereerste winnaar van het spel. Belgisch journalist, maar vooral bekend als broer van Walter. Een groepslid van zijn broer, Ben Crabbé, werd trouwens tweede in dat eerste seizoen",
+            "answer": "Alain Grootaers"
+          },
+          {
+            "value": 300,
+            "clue": "Eerste Nederlander die de finale wist te bereiken. Heeft roots in Suriname en is bij de noorderburen vooral bekend als columnist, acteur en radio- en televisiemaker",
+            "image": "https://image.volkskrant.nl/112144395/feature-crop/1200/1200/prem-radhakishun-screenshot-dwdd",
+            "answer": "Prem Radhakishun"
+          },
+          {
+            "value": 400,
+            "clue": "Bekendste mol uit het gelijknamige programma kon in 2016 Eva De Roo en Olga Leyers verslaan",
+            "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSKT01pwNS19ZHH9_rBeQG9Qq0QTIE5Z7s-yKMokxA1pQryIMh4uyXIGbFg7F02AjZ9bRhicpMny6r7tORgSy61ntQ6D8LPX1I_TNisbDQ&s=10",
+            "answer": "Gilles Van Bouwel"
+          },
+          {
+            "value": 500,
+            "clue": "Enige onbekende vlaming die ooit een podiumplaats wist te bemachtigen. In 2012 moest ze in Tomas Van Den Spiegel haar meerdere bekennen",
+            "image": "https://prod-img.standaard.be/public/nieuws/ba1jno-6ce632e2-2dc7-11e2-8857-3e0a08ea06c0-original.jpg/alternates/THREE_TWO_1620/6ce632e2-2dc7-11e2-8857-3e0a08ea06c0_original.jpg",
+            "answer": "Magali Cobbaert."
+          }
+        ]
+      }
+    ]
+  };
   const savedKey='janipardy-saved-quizzes-v1';
   const copy = x => JSON.parse(JSON.stringify(x));
   const valid = g => g && typeof g.title === 'string' && Array.isArray(g.categories) && g.categories.length > 0 && g.categories.length <= 8 && g.categories.every(c => c && typeof c.name === 'string' && (c.type === undefined || c.type === 'standard' || c.type === 'video') && Array.isArray(c.clues) && c.clues.length > 0 && c.clues.length <= 10 && c.clues.every(q => q && Number.isFinite(q.value) && q.value > 0 && typeof q.clue === 'string' && typeof q.answer === 'string' && (q.video === undefined || typeof q.video === 'string') && (q.image === undefined || typeof q.image === 'string')));
@@ -30,7 +205,7 @@
     $('#add-category').hidden=game.categories.length>=8;
   }
   function savedQuizzes(){try{const data=JSON.parse(localStorage.getItem(savedKey));return Array.isArray(data)?data.filter(valid):[];}catch{return [];}}
-  function renderSaved(){const list=$('#saved-list');list.replaceChildren();const entries=[{quiz:festivalQuiz,preset:true},...savedQuizzes().map(quiz=>({quiz,preset:false}))];entries.forEach(({quiz,preset},index)=>{const card=el('div',undefined,'saved-card'), details=el('div'), title=el('h3',quiz.title||'Quiz zonder naam'), description=el('p',preset?'Voorbeeldquiz · 2 categorieën · 7 vragen':`${quiz.categories.length} categorieën`), load=el('button','Open quiz','primary');details.append(title,description);load.onclick=()=>{if(!confirm('Deze quiz openen? Sla de huidige quiz eerst op als je die wilt bewaren.'))return;game=copy(quiz);selected=0;played=new Set();teams.forEach(t=>t.score=0);save();renderEditor();switchView('edit');};card.append(details,load);if(!preset){const remove=el('button','Verwijderen','secondary');remove.onclick=()=>{if(!confirm('Deze opgeslagen quiz verwijderen?'))return;const all=savedQuizzes();all.splice(index-1,1);try{localStorage.setItem(savedKey,JSON.stringify(all));renderSaved();}catch{alert('De quiz kon niet worden verwijderd.');}};card.append(remove);}list.append(card);});}
+  function renderSaved(){const list=$('#saved-list');list.replaceChildren();const entries=[{quiz:festivalQuiz,preset:true},...savedQuizzes().map(quiz=>({quiz,preset:false}))];entries.forEach(({quiz,preset},index)=>{const card=el('div',undefined,'saved-card'), details=el('div'), title=el('h3',quiz.title||'Quiz zonder naam'), description=el('p',preset?`Voorbeeldquiz · ${quiz.categories.length} categorieën · ${quiz.categories.reduce((total, category) => total + category.clues.length, 0)} vragen`:`${quiz.categories.length} categorieën`), load=el('button','Open quiz','primary');details.append(title,description);load.onclick=()=>{if(!confirm('Deze quiz openen? Sla de huidige quiz eerst op als je die wilt bewaren.'))return;game=copy(quiz);selected=0;played=new Set();teams.forEach(t=>t.score=0);save();renderEditor();switchView('edit');};card.append(details,load);if(!preset){const remove=el('button','Verwijderen','secondary');remove.onclick=()=>{if(!confirm('Deze opgeslagen quiz verwijderen?'))return;const all=savedQuizzes();all.splice(index-1,1);try{localStorage.setItem(savedKey,JSON.stringify(all));renderSaved();}catch{alert('De quiz kon niet worden verwijderd.');}};card.append(remove);}list.append(card);});}
   $('#save-quiz').onclick=()=>{const all=savedQuizzes();all.push(copy(game));try{localStorage.setItem(savedKey,JSON.stringify(all));renderSaved();}catch{alert('De quiz kon niet worden opgeslagen in deze browser.');}};
   function switchView(view){$('header').hidden=view==='play';$('.intro').hidden=view==='play';$('#editor').hidden=view!=='edit';$('#play').hidden=view!=='play';$('#saved').hidden=view!=='saved';document.querySelectorAll('.tabs button').forEach(b=>b.classList.toggle('active',b.dataset.view===view));if(view==='play')renderPlay();if(view==='saved')renderSaved();}
   function renderPlay(){
