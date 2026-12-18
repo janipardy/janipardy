@@ -11,7 +11,7 @@
     ].map(c=>({...c,clues:c.clues.map((a,i)=>({value:(i+1)*200,clue:a[0],answer:a[1]}))}))
   };
   const festivalQuiz = {
-    "title": "Niels gaat naar festivals",
+    "title": "2026 Part 1",
     "categories": [
       {
         "name": "Niels gaat naar festivals",
