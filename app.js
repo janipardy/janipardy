@@ -186,7 +186,176 @@
       }
     ]
   };
-  const partTwoQuiz={title:'2026 Part 2',categories:Array.from({length:5},(_,i)=>({name:`Categorie ${i+1}`,clues:Array.from({length:5},(_,j)=>({value:(j+1)*100,clue:'',answer:''}))}))};
+  const partTwoQuiz = {
+    "title": "2026 Part 2",
+    "categories": [
+      {
+        "name": "We didn't start the fire",
+        "clues": [
+          {
+            "value": 100,
+            "clue": "Amerikaanse zanger die de King of Rock and Roll wordt genoemd. Overleed op 42-jarige leeftijd op zijn landgoed Graceland",
+            "answer": "Elvis Presley"
+          },
+          {
+            "value": 200,
+            "clue": "Voormalige Belgische kolonie waarin ernstige misdaden tegen de mensenrechten plaatsvonden onder het bewind van koning Leopold II",
+            "answer": "Congo"
+          },
+          {
+            "value": 300,
+            "clue": "Historisch epos uit 1959 die 11 Oscars kon winnen. Het hoofdpersonage (waarnaar de film is vernoemd) wordt vertolkt door Charlton Heston. Hij speelt een Joodse prins die verraden wordt en vast komt te zitten als galeislaaf op een Romeins schip.",
+            "answer": "Ben-Hur"
+          },
+          {
+            "value": 400,
+            "clue": "Gefaalde poging van het Amerikaans leger om Cuba binnen te dringen om de regering van Fidel Castro te doen vallen. De troepen zouden hun missie beginnen op de  Bahía de Cochinos, maar werden al snel overmeesterd door het Cubaanse leger.",
+            "answer": "Varkensbaai/Bay of Pigs invasie"
+          },
+          {
+            "value": 500,
+            "clue": "Eerste secretaris van de Communistische Partij van de Sovjet-Unie van 7 september 1953 tot 14 oktober 1964. Leidde de 'de-Stalinizatie' van het land en begon de ruimterace met de VS.",
+            "answer": "Nikita Chroesjtsjov"
+          }
+        ]
+      },
+      {
+        "name": "Belgische tunnels",
+        "clues": [
+          {
+            "value": 100,
+            "clue": "Spook dat vaak opduikt in \"Suske en Wiske\" verhalen. Hij is de over-over-overgrootvader van Suske en leidt de spoken van de Zwarte Madam",
+            "image": "https://blog.wavin.com/hs-fs/hubfs/Imported_Blog_Media/dd324333-48c4-45c5-b7c1-7db03abecafe_antigoontunnel_werknemer_476x308_web-4-1.jpg?width=1072&height=1072&name=dd324333-48c4-45c5-b7c1-7db03abecafe_antigoontunnel_werknemer_476x308_web-4-1.jpg",
+            "answer": "Antigoon"
+          },
+          {
+            "value": 200,
+            "clue": "Speelgoed waarmee met kan jongleren. Bestaat uit twee komvormige delen die met hun bodem aan elkaar zijn verbonden. Er zijn ook twee stokjes die met een touw zijn verbonden. Hierbij kan het voorwerp aan het tollen worden gebracht zodat die in balans blijft, in de lucht kan worden gegooid en weer opgevangen.",
+            "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/34/Diabolo_project_tunnel_under_Brussels_airport.jpg/1280px-Diabolo_project_tunnel_under_Brussels_airport.jpg",
+            "answer": "Diabolo"
+          },
+          {
+            "value": 300,
+            "clue": "Stad in namen. In de Notre-Dame de Saint-Rémy abdij wordt het gelijknamige trappistenbier gebrouwen. In de buurt liggen ook de grotten van Han en het Gallo-Romeinse archeopark Malagne.",
+            "image": "https://upload.wikimedia.org/wikipedia/commons/8/80/Tunnel_de_Rochefort_-_Ligne_150_-_septembre_2018.jpg",
+            "answer": "Rochefort"
+          },
+          {
+            "value": 400,
+            "clue": "Aankomstplek van de \"In Flanders Fields\" voorjaarsklassieker. Werd dit jaar gewonnen door Jasper Philipsen. Combineert open vlaktes, kasseistroken, plugstreets en hellingen rond het Heuvelland",
+            "image": "https://www.verkeerscentrum.be/sites/default/files/styles/full_width_md/public/2021-07/wevelgemtunnel.jpg",
+            "answer": "Wevelgem"
+          },
+          {
+            "value": 500,
+            "clue": "Bijnaam van Serge Régnier die er in slaagde 31 keer vader te worden. De gemeente waar zijn bijnaam naar verwijst ligt maakt deel uit van Charlerloi en is vooral berucht omwille van de zaak-Dutroux.",
+            "image": "https://www.dhnet.be/resizer/v2/UQN6H7HFONDNZJYNLBFGXWLZQA.jpg?auth=9fa634b72ebdd1316ba10b3bf83022985b5fbed2aa1743122d636c0f4e37017b&width=1200&height=800&quality=85&focal=492%2C332",
+            "answer": "(De stier van) Marcinelle"
+          }
+        ]
+      },
+      {
+        "name": "CycLogo's",
+        "clues": [
+          {
+            "value": 100,
+            "clue": "Sportwinkelketen met eigen merken (zoals Quechua, Kalenji, Domyos, Kipsta en Van Rysel) en een ruim aanbod aan sportkleding, schoenen en materiaal voor meer dan 70 sporten",
+            "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcREZtW-qKVIDB1wVfYv-MLMcHa7Ai6rLwCxX_Z_2q7IChiqWDd-WvqUF24&s=10",
+            "answer": "Decathlon"
+          },
+          {
+            "value": 200,
+            "clue": "Vliegt vanuit Europese markten op vakantiebestemmingen met een sterke focus op Turkije en het Middellandse Zeegebied.",
+            "image": "https://s3-eu-west-1.amazonaws.com/tpd/logos/5bc3289e6ada9e0001aeba58/0x0.png",
+            "answer": "Corendon"
+          },
+          {
+            "value": 300,
+            "clue": "Belgische coöperatieve bank-verzekeraar met hoofdzetel in Anderlecht, gericht op particulieren, zelfstandigen en lokale ondernemers",
+            "image": "https://play-lh.googleusercontent.com/TxGgh6t7YK2gxW8JgokPLn7VWjREmyBLSB5mZ2uRPR7V6wecjdIZdlvx0cEviY4krSXRKrk9HhSNA3_eK68ZKv4",
+            "answer": "Crelan"
+          },
+          {
+            "value": 400,
+            "clue": "Zwitserse holding met zetel in Basel, waarvan de werkmaatschappijen actief zijn in het bank- en verzekeringswezen",
+            "image": "https://media.licdn.com/dms/image/v2/D4E0BAQFk8UuDtovSEQ/company-logo_200_200/company-logo_200_200/0/1666853778547/baloise_be_logo?e=2147483647&v=beta&t=TKs8jov2TrAzvrvfl-VPa0s-cxSMcZHe65e7VKE1ta0",
+            "answer": "Baloise"
+          },
+          {
+            "value": 500,
+            "clue": "Belgische leverancier van bouwkranen uit Geel (Antwerpen). Het bedrijf richt zich op professionele aannemers en zelfbouwers voor de verhuur en verkoop van snelmontagekranen en torenkranen",
+            "image": "https://media.licdn.com/dms/image/v2/C4E0BAQHPPmVLywwpuw/company-logo_200_200/company-logo_200_200/0/1630653290859/de_ceuster_nv_bouwkranen_logo?e=2147483647&v=beta&t=8Y41CvodIYR_mPm4YdMZuZPXClFW5kNr3UgEBMuCSKI",
+            "answer": "De Ceuster"
+          }
+        ]
+      },
+      {
+        "name": "De grote gokronde",
+        "clues": [
+          {
+            "value": 100,
+            "clue": "Aantal winaars van de hoofdprijs in de Vlaamse versie van het programma \"Wie wordt Multimiljonair?\"",
+            "answer": "1"
+          },
+          {
+            "value": 200,
+            "clue": "Aantal afleveringen van de reeks 'Mr. Bean (1990-1995)'",
+            "answer": "14"
+          },
+          {
+            "value": 300,
+            "clue": "Aantal waterdiersoorten ontdekt door de Nippon Foundation–Nekton Ocean Census tussen april 2025 en maart 2026",
+            "answer": "1.121"
+          },
+          {
+            "value": 400,
+            "clue": "Aantal mensen met een betaald politiek mandaat in België",
+            "answer": "31.800"
+          },
+          {
+            "value": 500,
+            "clue": "Kostprijs Patriot-raket (in dollar), gebruikt als luchtverdedigingswapensysteem",
+            "answer": "4 miljoen"
+          }
+        ]
+      },
+      {
+        "name": "De wereld rond met ChatGPT",
+        "clues": [
+          {
+            "value": 100,
+            "clue": "Welk land zie je op de afbeelding?",
+            "image": "images/2026-part-2/wereld-rond-100.webp",
+            "answer": "Mexico (Frida Kahlo, a mariachi musician with a guitar, pyramids inspired by Teotihuacan and Chichén Itzá, colonial architecture, a jaguar, a monarch butterfly, a sugar skull, agave, marigolds, mountains and a tropical coast)"
+          },
+          {
+            "value": 200,
+            "clue": "Welk land zie je op de afbeelding?",
+            "image": "images/2026-part-2/wereld-rond-200.webp",
+            "answer": "Canada (Joni Mitchell with a guitar, a hockey player, the CN Tower, Château Frontenac, Niagara Falls, the Rocky Mountains, a lake and canoe, northern lights, a moose, a polar bear, a beaver, maple leaves and wildflowers)"
+          },
+          {
+            "value": 300,
+            "clue": "Welk land zie je op de afbeelding?",
+            "image": "images/2026-part-2/wereld-rond-300.webp",
+            "answer": "Monaco (\tGrace Kelly, the Monte Carlo Casino, the Prince’s Palace, Port Hercules and its yachts, the Oceanographic Museum, a racing car on a hairpin turn, hillside buildings, the Mediterranean coast, palm trees and bougainvillea)"
+          },
+          {
+            "value": 400,
+            "clue": "Welk land zie je op de afbeelding?",
+            "image": "images/2026-part-2/wereld-rond-400.webp",
+            "answer": "Zuid-Korea (Bong Joon-ho, a K-pop dancer, N Seoul Tower, Gyeongbokgung Palace, traditional hanok houses, Jeju Island’s volcanic landscape and stone statues, a tiger, a magpie, bibimbap, a traditional drum and cherry blossoms)"
+          },
+          {
+            "value": 500,
+            "clue": "Welk land zie je op de afbeelding?",
+            "image": "images/2026-part-2/wereld-rond-500.webp",
+            "answer": "Barbados (Rihanna, a steelpan musician, Bridgetown’s Parliament Buildings, a striped lighthouse, Bathsheba-inspired coastal rocks, a flying fish, a sea turtle, sugar cane, hibiscus, palm trees and a Caribbean beach)"
+          }
+        ]
+      }
+    ]
+  };
   const savedKey='janipardy-saved-quizzes-v1';
   const copy = x => JSON.parse(JSON.stringify(x));
   const valid = g => g && typeof g.title === 'string' && Array.isArray(g.categories) && g.categories.length > 0 && g.categories.length <= 8 && g.categories.every(c => c && typeof c.name === 'string' && (c.type === undefined || c.type === 'standard' || c.type === 'video') && Array.isArray(c.clues) && c.clues.length > 0 && c.clues.length <= 10 && c.clues.every(q => q && Number.isFinite(q.value) && q.value > 0 && typeof q.clue === 'string' && typeof q.answer === 'string' && (q.video === undefined || typeof q.video === 'string') && (q.image === undefined || typeof q.image === 'string')));
